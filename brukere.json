@@ -1,7 +1,17 @@
 [
   {
-    "id": "06ee0a00-77a8-46c0-b952-e12bfd8cfb9f",
-    "brukernavn": "nybruker",
-    "passord": "nybruker"
+    "id": "61b33064-4afc-40b1-8472-a6957786ba9f",
+    "brukernavn": "antonioooo",
+    "passordHash": "$2b$12$JR4KTMX21xJYlftY5WDfeenWfo7x7m.XJMLr7r43QyyPKRIibamUG"
+  },
+  {
+    "id": "eec9e337-fd47-4cf4-aab8-ab65766afa35",
+    "brukernavn": "anton",
+    "passordHash": "$2b$12$uR2g6iOuP8Eq9p6NOo45i.OJQ4M0vn.PpZv7AqLEHHkBC6ouB5Sm6"
+  },
+  {
+    "id": "06801cd2-6ea1-4272-8c4c-7981abb2b686",
+    "brukernavn": "antoon",
+    "passordHash": "$2b$12$BS1fyAjuAvBqKSyeovEj4ubeUuwnXkYMtCXQfAtegDUkrmxfOthde"
   }
 ]
